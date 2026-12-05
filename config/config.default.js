@@ -36,7 +36,7 @@ module.exports = {
           provider: 'openai-compatible',
           baseURL: 'https://api.deepseek.com/v1',
           model: 'deepseek-chat',
-          apiKey: 'sk-977ceb893b194ba3a201f3f362511556'
+          apiKey: 'xxx'
         }
       }
     }
