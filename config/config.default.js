@@ -1,5 +1,5 @@
 module.exports = {
-	name: 'elpis-demo',
+  name: 'elpis-demo',
   jwtSecreKey: 'b87e4ac8215ca7283f5f8a82452d7e6a',
   // 数据库配置
   db: {
@@ -20,5 +20,25 @@ module.exports = {
     whiteList: [
       '/api/auth/logout'
     ]
+  },
+  // ai.llm 形状的唯一真源；default / local / beta / prod 四份配置沿用同一结构
+  ai: {
+    llm: {
+      default: 'deepseek',
+      models: {
+        qwen: {
+          provider: 'openai-compatible',
+          baseURL: 'https://dashscope.aliyuncs.com/compatible-mode/v1',
+          model: 'qwen-plus',
+          apiKey: 'xxxx'
+        },
+        deepseek: {
+          provider: 'openai-compatible',
+          baseURL: 'https://api.deepseek.com/v1',
+          model: 'deepseek-chat',
+          apiKey: 'sk-977ceb893b194ba3a201f3f362511556'
+        }
+      }
+    }
   }
 }

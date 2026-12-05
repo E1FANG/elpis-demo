@@ -20,11 +20,15 @@
       "@nestjs/core": ["../elpis/node_modules/@nestjs/core"],
       "class-validator": ["../elpis/node_modules/class-validator"],
       "class-transformer": ["../elpis/node_modules/class-transformer"],
+      "@fsiaonma/elpis": ["../elpis/dist/nest-public"],
       "@fsiaonma/elpis/nest": ["../elpis/dist/nest-public"]
     }
   },
   "include": [
     "app/modules/**/*.ts",
+    "app/skills/**/*.ts",
+    "app/agents/**/*.ts",
+    "app/prompts/**/*.ts",
     "node_modules/@fsiaonma/elpis/app/types/express.d.ts"
   ]
 }
