@@ -37,6 +37,12 @@ module.exports = {
           baseURL: 'https://api.deepseek.com/v1',
           model: 'deepseek-chat',
           apiKey: 'xxx'
+        },
+        mock: {
+          use: require('../dist/llm-providers/mock.provider').MockProvider
+        },
+        local: {
+          use: require('../dist/llm-providers/local.provider').LocalProvider
         }
       }
     }

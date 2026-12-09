@@ -29,6 +29,7 @@
     "app/skills/**/*.ts",
     "app/agents/**/*.ts",
     "app/prompts/**/*.ts",
+    "app/llm-providers/**/*.ts",
     "node_modules/@fsiaonma/elpis/app/types/express.d.ts"
   ]
 }
